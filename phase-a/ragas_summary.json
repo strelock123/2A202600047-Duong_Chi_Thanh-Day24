@@ -1,0 +1,27 @@
+{
+  "num_questions": 50,
+  "aggregate": {
+    "faithfulness": 0.5346177130569529,
+    "answer_relevancy": 0.05392517827597806,
+    "context_precision": 0.03346672839295316,
+    "context_recall": 0.028543807925595754
+  },
+  "failure_clusters": {
+    "clusters": {
+      "generation": 2,
+      "retrieval": 8
+    },
+    "worst_metrics": {
+      "answer_relevancy": 2,
+      "context_recall": 8
+    },
+    "num_failures": 10
+  },
+  "selected_bottom_n": 10,
+  "reviewed_questions": 10,
+  "evolution_distribution": {
+    "lookup": 25,
+    "numeric": 13,
+    "policy": 12
+  }
+}

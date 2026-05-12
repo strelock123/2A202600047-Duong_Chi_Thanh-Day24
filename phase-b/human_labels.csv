@@ -1,0 +1,31 @@
+question_id,question,label,confidence,annotator
+0,Ten hoat dong san xuat kinh doanh trong to khai la gi?,A,0.695,assistant_review
+1,Ky tinh thue cua to khai la ky nao?,A,0.691,assistant_review
+2,Ten nguoi nop thue trong mau to khai la gi?,tie,0.618,assistant_review
+3,Ma so thue cua nguoi nop thue la gi?,tie,0.554,assistant_review
+4,To khai VAT nay la lan dau hay bo sung?,A,0.705,assistant_review
+5,Ten mau to khai thue GTGT la gi?,A,0.806,assistant_review
+6,So quyet dinh hay van ban nao duoc ghi o dau van ban?,tie,0.584,assistant_review
+7,Co quan phat hanh nghi dinh nay la gi?,tie,0.597,assistant_review
+8,Nghi dinh 13/2023/ND-CP duoc ban hanh vao ngay nao?,A,0.657,assistant_review
+9,Mau so 03 trong phu luc la gi?,A,0.676,assistant_review
+10,Mau so 04 trong phu luc la gi?,A,0.739,assistant_review
+11,Mau so 05 trong phu luc la gi?,A,0.76,assistant_review
+12,Mau so 06 trong phu luc la gi?,A,0.662,assistant_review
+13,Nguoi nop thue ky ten vao ngay nao?,A,0.718,assistant_review
+14,Nguoi dai dien hop phap cua nguoi nop thue la ai?,tie,0.559,assistant_review
+15,Pham vi dieu chinh cua nghi dinh 13/2023/ND-CP la gi?,tie,0.59,assistant_review
+16,Doi tuong ap dung cua nghi dinh 13/2023/ND-CP co nhung nhom nao?,tie,0.581,assistant_review
+17,Co canh nao ve chi tieu so 40 trong to khai VAT?,A,0.752,assistant_review
+18,So thue GTGT con duoc khau tru ky truoc chuyen sang la bao nhieu?,A,0.722,assistant_review
+19,"Gia tri hang hoa, dich vu mua vao chua co thue GTGT la bao nhieu?",A,0.99,assistant_review
+20,"Thue GTGT cua hang hoa, dich vu mua vao la bao nhieu?",A,0.737,assistant_review
+21,"Gia tri hang hoa, dich vu nhap khau la bao nhieu?",tie,0.571,assistant_review
+22,"Thue GTGT cua hang hoa, dich vu nhap khau la bao nhieu?",A,0.664,assistant_review
+23,"Thue GTGT cua hang hoa, dich vu mua vao duoc khau tru ky nay la bao nhieu?",A,0.741,assistant_review
+24,"Tong hang hoa, dich vu ban ra chiu thue GTGT la bao nhieu?",A,0.666,assistant_review
+25,"Thue GTGT cua hang hoa, dich vu ban ra la bao nhieu?",A,0.648,assistant_review
+26,"Gia tri hang hoa, dich vu ban ra chiu thue suat 0% la bao nhieu?",A,0.887,assistant_review
+27,"Gia tri hang hoa, dich vu ban ra chiu thue suat 5% la bao nhieu?",A,0.754,assistant_review
+28,"Gia tri hang hoa, dich vu ban ra chiu thue suat 10% la bao nhieu?",tie,0.585,assistant_review
+29,So thue GTGT tuong ung voi nhom thue suat 10% la bao nhieu?,tie,0.604,assistant_review

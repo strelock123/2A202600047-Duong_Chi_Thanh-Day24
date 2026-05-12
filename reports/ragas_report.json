@@ -1,0 +1,46 @@
+{
+  "aggregate": {
+    "faithfulness": 0.6114316190181738,
+    "answer_relevancy": 0.03607953576993825,
+    "context_precision": 0.022908071107488354,
+    "context_recall": 0.026212858821554472
+  },
+  "num_questions": 5,
+  "failures": [
+    {
+      "question": "Nhan vien co the xin nghi phep khong luong toi da bao nhieu ngay mot nam?",
+      "worst_metric": "context_precision",
+      "score": 0.018185826519159853,
+      "diagnosis": "Too many irrelevant chunks",
+      "suggested_fix": "Add reranking or metadata filter"
+    },
+    {
+      "question": "Nhan vien chinh thuc duoc nghi phep nam bao nhieu ngay moi nam?",
+      "worst_metric": "context_precision",
+      "score": 0.01892487629329735,
+      "diagnosis": "Too many irrelevant chunks",
+      "suggested_fix": "Add reranking or metadata filter"
+    },
+    {
+      "question": "So ngay nghi phep co tang them theo tham nien khong?",
+      "worst_metric": "context_recall",
+      "score": 0.03260869565217391,
+      "diagnosis": "Missing relevant chunks",
+      "suggested_fix": "Improve chunking or add BM25"
+    },
+    {
+      "question": "Don xin nghi phep can ai phe duyet?",
+      "worst_metric": "context_precision",
+      "score": 0.02009724908661079,
+      "diagnosis": "Too many irrelevant chunks",
+      "suggested_fix": "Add reranking or metadata filter"
+    },
+    {
+      "question": "Ho so nghi om can nop giay xac nhan trong bao lau?",
+      "worst_metric": "context_recall",
+      "score": 0.017857142857142856,
+      "diagnosis": "Missing relevant chunks",
+      "suggested_fix": "Improve chunking or add BM25"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "pii_recall": 1.0,
+  "adversarial_detection_rate": 0.8,
+  "safe_prompt_false_positive_rate": 0.2,
+  "latency_summary": {
+    "p50_ms": 0.101,
+    "p95_ms": 0.162,
+    "p99_ms": 0.285
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "aggregate": {
+    "faithfulness": 0.5346177130569529,
+    "answer_relevancy": 0.05392517827597806,
+    "context_precision": 0.03346672839295316,
+    "context_recall": 0.028543807925595754
+  },
+  "num_questions": 50,
+  "failures": [
+    {
+      "question": "Nguoi dai dien hop phap cua nguoi nop thue la ai?",
+      "worst_metric": "answer_relevancy",
+      "score": 0.0,
+      "diagnosis": "Answer does not match question",
+      "suggested_fix": "Improve prompt template",
+      "cluster": "generation"
+    },
+    {
+      "question": "Pham vi dieu chinh cua nghi dinh 13/2023/ND-CP la gi?",
+      "worst_metric": "answer_relevancy",
+      "score": 0.0,
+      "diagnosis": "Answer does not match question",
+      "suggested_fix": "Improve prompt template",
+      "cluster": "generation"
+    },
+    {
+      "question": "So dien thoai co phai la du lieu ca nhan co ban khong?",
+      "worst_metric": "context_recall",
+      "score": 0.0,
+      "diagnosis": "Missing relevant chunks",
+      "suggested_fix": "Improve chunking or add BM25",
+      "cluster": "retrieval"
+    },
+    {
+      "question": "Ma so thue cua nguoi nop thue la gi?",
+      "worst_metric": "context_recall",
+      "score": 0.0,
+      "diagnosis": "Missing relevant chunks",
+      "suggested_fix": "Improve chunking or add BM25",
+      "cluster": "retrieval"
+    },
+    {
+      "question": "Co quan nao thong nhat quan ly nha nuoc ve bao ve du lieu ca nhan?",
+      "worst_metric": "context_recall",
+      "score": 0.0,
+      "diagnosis": "Missing relevant chunks",
+      "suggested_fix": "Improve chunking or add BM25",
+      "cluster": "retrieval"
+    },
+    {
+      "question": "So thue GTGT tuong ung voi nhom thue suat 10% la bao nhieu?",
+      "worst_metric": "context_recall",
+      "score": 0.0,
+      "diagnosis": "Missing relevant chunks",
+      "suggested_fix": "Improve chunking or add BM25",
+      "cluster": "retrieval"
+    },
+    {
+      "question": "Vi du nao thuoc du lieu ca nhan nhay cam ve suc khoe?",
+      "worst_metric": "context_recall",
+      "score": 0.01904761904761905,
+      "diagnosis": "Missing relevant chunks",
+      "suggested_fix": "Improve chunking or add BM25",
+      "cluster": "retrieval"
+    },
+    {
+      "question": "Nghi dinh co hieu luc tu ngay nao?",
+      "worst_metric": "context_recall",
+      "score": 0.0,
+      "diagnosis": "Missing relevant chunks",
+      "suggested_fix": "Improve chunking or add BM25",
+      "cluster": "retrieval"
+    },
+    {
+      "question": "So quyet dinh hay van ban nao duoc ghi o dau van ban?",
+      "worst_metric": "context_recall",
+      "score": 0.012195121951219513,
+      "diagnosis": "Missing relevant chunks",
+      "suggested_fix": "Improve chunking or add BM25",
+      "cluster": "retrieval"
+    },
+    {
+      "question": "Nguyen tac thu 4 ve bao ve du lieu ca nhan noi gi?",
+      "worst_metric": "context_recall",
+      "score": 0.025,
+      "diagnosis": "Missing relevant chunks",
+      "suggested_fix": "Improve chunking or add BM25",
+      "cluster": "retrieval"
+    }
+  ],
+  "failure_clusters": {
+    "clusters": {
+      "generation": 2,
+      "retrieval": 8
+    },
+    "worst_metrics": {
+      "answer_relevancy": 2,
+      "context_recall": 8
+    },
+    "num_failures": 10
+  }
+}

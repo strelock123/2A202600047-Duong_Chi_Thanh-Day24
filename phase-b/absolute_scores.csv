@@ -1,0 +1,31 @@
+question_id,question,groundedness,correctness,relevance,completeness,average
+0,Ten hoat dong san xuat kinh doanh trong to khai la gi?,0.633803,0.054054,0.075,0.243243,0.251525
+1,Ky tinh thue cua to khai la ky nao?,0.521528,0.0,0.038462,0.2,0.189997
+2,Ten nguoi nop thue trong mau to khai la gi?,0.5125,0.0,0.0625,0.2,0.19375
+3,Ma so thue cua nguoi nop thue la gi?,0.375,0.0,0.1,0.2,0.16875
+4,To khai VAT nay la lan dau hay bo sung?,0.521528,0.0,0.035714,0.2,0.189311
+5,Ten mau to khai thue GTGT la gi?,0.584722,0.058824,0.0625,0.247059,0.238276
+6,So quyet dinh hay van ban nao duoc ghi o dau van ban?,0.425,0.0,0.052632,0.2,0.169408
+7,Co quan phat hanh nghi dinh nay la gi?,0.54697,0.0,0.026316,0.2,0.193321
+8,Nghi dinh 13/2023/ND-CP duoc ban hanh vao ngay nao?,0.492381,0.0,0.029412,0.2,0.180448
+9,Mau so 03 trong phu luc la gi?,0.574766,0.0,0.022727,0.2,0.199373
+10,Mau so 04 trong phu luc la gi?,0.649565,0.0,0.033898,0.2,0.220866
+11,Mau so 05 trong phu luc la gi?,0.604902,0.043478,0.021277,0.234783,0.22611
+12,Mau so 06 trong phu luc la gi?,0.519565,0.0,0.055556,0.2,0.19378
+13,Nguoi nop thue ky ten vao ngay nao?,0.523837,0.035714,0.033333,0.228571,0.205364
+14,Nguoi dai dien hop phap cua nguoi nop thue la ai?,0.395882,0.0,0.0,0.2,0.148971
+15,Pham vi dieu chinh cua nghi dinh 13/2023/ND-CP la gi?,0.394318,0.045455,0.0,0.236364,0.169034
+16,Doi tuong ap dung cua nghi dinh 13/2023/ND-CP co nhung nhom nao?,0.401705,0.0,0.047619,0.2,0.162331
+17,Co canh nao ve chi tieu so 40 trong to khai VAT?,0.566667,0.052632,0.04878,0.242105,0.227546
+18,So thue GTGT con duoc khau tru ky truoc chuyen sang la bao nhieu?,0.622297,0.0,0.022727,0.2,0.211256
+19,"Gia tri hang hoa, dich vu mua vao chua co thue GTGT la bao nhieu?",0.59375,0.190476,0.058824,0.352381,0.298858
+20,"Thue GTGT cua hang hoa, dich vu mua vao la bao nhieu?",0.59375,0.0,0.03125,0.2,0.20625
+21,"Gia tri hang hoa, dich vu nhap khau la bao nhieu?",0.5372,0.0,0.021739,0.2,0.189735
+22,"Thue GTGT cua hang hoa, dich vu nhap khau la bao nhieu?",0.5372,0.0,0.021277,0.2,0.189619
+23,"Thue GTGT cua hang hoa, dich vu mua vao duoc khau tru ky nay la bao nhieu?",0.59375,0.0,0.027027,0.2,0.205194
+24,"Tong hang hoa, dich vu ban ra chiu thue GTGT la bao nhieu?",0.53,0.0,0.068966,0.2,0.199741
+25,"Thue GTGT cua hang hoa, dich vu ban ra la bao nhieu?",0.541803,0.0,0.071429,0.2,0.203308
+26,"Gia tri hang hoa, dich vu ban ra chiu thue suat 0% la bao nhieu?",0.586364,0.0625,0.107143,0.25,0.251502
+27,"Gia tri hang hoa, dich vu ban ra chiu thue suat 5% la bao nhieu?",0.664286,0.0,0.053571,0.2,0.229464
+28,"Gia tri hang hoa, dich vu ban ra chiu thue suat 10% la bao nhieu?",0.411905,0.0,0.086957,0.2,0.174715
+29,So thue GTGT tuong ung voi nhom thue suat 10% la bao nhieu?,0.437838,0.0,0.047619,0.2,0.171364

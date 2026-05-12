@@ -1,0 +1,15 @@
+{
+  "aggregate": {
+    "faithfulness": 0.6051137382723131,
+    "answer_relevancy": 0.008527923835859411,
+    "context_precision": 0.007085508034317863,
+    "context_recall": 0.008507879309049941
+  },
+  "num_questions": 50,
+  "failures": [],
+  "failure_clusters": {
+    "clusters": {},
+    "worst_metrics": {},
+    "num_failures": 0
+  }
+}

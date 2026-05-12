@@ -1,0 +1,51 @@
+question,faithfulness,answer_relevancy,context_precision,context_recall
+Ten hoat dong san xuat kinh doanh trong to khai la gi?,0.661972,0.075,0.062147,0.054054
+Ky tinh thue cua to khai la ky nao?,0.558333,0.038462,0.025592,0.0
+Ten nguoi nop thue trong mau to khai la gi?,0.55,0.0625,0.033918,0.0
+Ma so thue cua nguoi nop thue la gi?,0.423077,0.1,0.006944,0.0
+To khai VAT nay la lan dau hay bo sung?,0.558333,0.035714,0.024321,0.0
+Ten mau to khai thue GTGT la gi?,0.616667,0.0625,0.041829,0.058824
+So quyet dinh hay van ban nao duoc ghi o dau van ban?,0.469231,0.052632,0.026672,0.012195
+Co quan phat hanh nghi dinh nay la gi?,0.581818,0.026316,0.018752,0.0
+Nghi dinh 13/2023/ND-CP duoc ban hanh vao ngay nao?,0.531429,0.029412,0.039362,0.037736
+Mau so 03 trong phu luc la gi?,0.607477,0.022727,0.0199,0.026087
+Mau so 04 trong phu luc la gi?,0.676522,0.033898,0.021596,0.007752
+Mau so 05 trong phu luc la gi?,0.635294,0.021277,0.016093,0.043478
+Mau so 06 trong phu luc la gi?,0.556522,0.055556,0.02225,0.007812
+Nguoi nop thue ky ten vao ngay nao?,0.560465,0.033333,0.02048,0.035714
+Nguoi dai dien hop phap cua nguoi nop thue la ai?,0.442353,0.0,0.0,0.0
+Pham vi dieu chinh cua nghi dinh 13/2023/ND-CP la gi?,0.440909,0.0,0.032167,0.045455
+Doi tuong ap dung cua nghi dinh 13/2023/ND-CP co nhung nhom nao?,0.447727,0.047619,0.042271,0.036697
+Co canh nao ve chi tieu so 40 trong to khai VAT?,0.6,0.04878,0.035354,0.052632
+So thue GTGT con duoc khau tru ky truoc chuyen sang la bao nhieu?,0.651351,0.022727,0.020247,0.0
+"Gia tri hang hoa, dich vu mua vao chua co thue GTGT la bao nhieu?",0.625,0.058824,0.04537,0.190476
+"Thue GTGT cua hang hoa, dich vu mua vao la bao nhieu?",0.625,0.03125,0.02377,0.053571
+"Gia tri hang hoa, dich vu nhap khau la bao nhieu?",0.5728,0.021739,0.005464,0.0
+"Thue GTGT cua hang hoa, dich vu nhap khau la bao nhieu?",0.5728,0.021277,0.005376,0.0
+"Thue GTGT cua hang hoa, dich vu mua vao duoc khau tru ky nay la bao nhieu?",0.625,0.027027,0.021232,0.053571
+"Tong hang hoa, dich vu ban ra chiu thue GTGT la bao nhieu?",0.566154,0.068966,0.032977,0.0
+"Thue GTGT cua hang hoa, dich vu ban ra la bao nhieu?",0.577049,0.071429,0.033535,0.0
+"Gia tri hang hoa, dich vu ban ra chiu thue suat 0% la bao nhieu?",0.618182,0.107143,0.069293,0.0625
+"Gia tri hang hoa, dich vu ban ra chiu thue suat 5% la bao nhieu?",0.69011,0.053571,0.045972,0.010989
+"Gia tri hang hoa, dich vu ban ra chiu thue suat 10% la bao nhieu?",0.457143,0.086957,0.039753,0.0
+So thue GTGT tuong ung voi nhom thue suat 10% la bao nhieu?,0.481081,0.047619,0.023218,0.0
+"Tong doanh thu hang hoa, dich vu ban ra la bao nhieu?",0.580952,0.068966,0.042798,0.0
+"Tong thue GTGT hang hoa, dich vu ban ra la bao nhieu?",0.566154,0.071429,0.033851,0.0
+Dinh nghia du lieu ca nhan la gi?,0.442353,0.076923,0.032997,0.027778
+Du lieu ca nhan bao gom nhung nhom nao?,0.461017,0.071429,0.04682,0.071429
+Du lieu ca nhan co ban gom nhung gi?,0.44,0.071429,0.045191,0.025316
+Du lieu ca nhan nhay cam la gi?,0.454545,0.076923,0.048303,0.0625
+Vi du nao thuoc du lieu ca nhan nhay cam ve suc khoe?,0.442353,0.058824,0.035325,0.019048
+So dien thoai co phai la du lieu ca nhan co ban khong?,0.433645,0.058824,0.037004,0.0
+"So chung minh nhan dan, so dinh danh ca nhan va so ho chieu thuoc nhom nao?",0.64466,0.037037,0.023132,0.009259
+Du lieu vi tri xac dinh qua dich vu dinh vi thuoc nhom nao?,0.437895,0.058824,0.038547,0.090909
+Nguyen tac thu 4 ve bao ve du lieu ca nhan noi gi?,0.43913,0.058824,0.042573,0.025
+Nghi dinh co hieu luc tu ngay nao?,0.44186,0.076923,0.04182,0.0
+"Doanh nghiep sieu nho, doanh nghiep nho, doanh nghiep vua va khoi nghiep duoc mien quy dinh nao trong 2 nam dau?",0.580583,0.068182,0.0551,0.058824
+Bai toan chuyen du lieu ca nhan ra nuoc ngoai duoc hieu nhu the nao?,0.492308,0.05,0.061084,0.04878
+Ben kiem soat du lieu ca nhan la gi?,0.446154,0.071429,0.036546,0.05
+Ben xu ly du lieu ca nhan la gi?,0.446154,0.071429,0.036546,0.034483
+Ben kiem soat va xu ly du lieu ca nhan la gi?,0.446154,0.058824,0.033355,0.041667
+Ben thu ba la gi?,0.659701,0.030303,0.023819,0.012048
+Xu ly du lieu ca nhan tu dong la gi?,0.446154,0.142857,0.067716,0.060606
+Co quan nao thong nhat quan ly nha nuoc ve bao ve du lieu ca nhan?,0.449315,0.052632,0.034951,0.0

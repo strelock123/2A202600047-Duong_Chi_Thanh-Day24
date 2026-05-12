@@ -1,0 +1,252 @@
+[
+  {
+    "question": "Ten hoat dong san xuat kinh doanh trong to khai la gi?",
+    "ground_truth": "Hoat dong san xuat kinh doanh thong thuong",
+    "distribution": "lookup"
+  },
+  {
+    "question": "Ky tinh thue cua to khai la ky nao?",
+    "ground_truth": "Quy 4 nam 2024",
+    "distribution": "lookup"
+  },
+  {
+    "question": "Ten nguoi nop thue trong mau to khai la gi?",
+    "ground_truth": "CONG TY CO PHAN DHA SURFACES",
+    "distribution": "lookup"
+  },
+  {
+    "question": "Ma so thue cua nguoi nop thue la gi?",
+    "ground_truth": "0106769437",
+    "distribution": "lookup"
+  },
+  {
+    "question": "To khai VAT nay la lan dau hay bo sung?",
+    "ground_truth": "Bo sung lan thu: [1]",
+    "distribution": "lookup"
+  },
+  {
+    "question": "Ten mau to khai thue GTGT la gi?",
+    "ground_truth": "To khai thue gia tri gia tang (Mau so 01/GTGT)",
+    "distribution": "lookup"
+  },
+  {
+    "question": "So quyet dinh hay van ban nao duoc ghi o dau van ban?",
+    "ground_truth": "So 13/2023/ND-CP",
+    "distribution": "lookup"
+  },
+  {
+    "question": "Co quan phat hanh nghi dinh nay la gi?",
+    "ground_truth": "Van phong Chinh phu",
+    "distribution": "lookup"
+  },
+  {
+    "question": "Nghi dinh 13/2023/ND-CP duoc ban hanh vao ngay nao?",
+    "ground_truth": "17 thang 4 nam 2023",
+    "distribution": "lookup"
+  },
+  {
+    "question": "Mau so 03 trong phu luc la gi?",
+    "ground_truth": "Thong bao vi pham quy dinh bao ve du lieu ca nhan",
+    "distribution": "lookup"
+  },
+  {
+    "question": "Mau so 04 trong phu luc la gi?",
+    "ground_truth": "Thong bao gui ho so danh gia tac dong xu ly du lieu ca nhan",
+    "distribution": "lookup"
+  },
+  {
+    "question": "Mau so 05 trong phu luc la gi?",
+    "ground_truth": "Thong bao thay doi noi dung ho so",
+    "distribution": "lookup"
+  },
+  {
+    "question": "Mau so 06 trong phu luc la gi?",
+    "ground_truth": "Ho so danh gia tac dong chuyen du lieu ca nhan ra nuoc ngoai",
+    "distribution": "lookup"
+  },
+  {
+    "question": "Nguoi nop thue ky ten vao ngay nao?",
+    "ground_truth": "Ngay 24 thang 01 nam 2025",
+    "distribution": "lookup"
+  },
+  {
+    "question": "Nguoi dai dien hop phap cua nguoi nop thue la ai?",
+    "ground_truth": "Trinh Huu Sang",
+    "distribution": "lookup"
+  },
+  {
+    "question": "Pham vi dieu chinh cua nghi dinh 13/2023/ND-CP la gi?",
+    "ground_truth": "Quy dinh ve bao ve du lieu ca nhan va trach nhiem bao ve du lieu ca nhan cua co quan, to chuc, ca nhan co lien quan.",
+    "distribution": "lookup"
+  },
+  {
+    "question": "Doi tuong ap dung cua nghi dinh 13/2023/ND-CP co nhung nhom nao?",
+    "ground_truth": "Co quan, to chuc, ca nhan Viet Nam; co quan, to chuc, ca nhan nuoc ngoai tai Viet Nam; co quan, to chuc, ca nhan Viet Nam hoat dong tai nuoc ngoai; va co quan, to chuc, ca nhan nuoc ngoai truc tiep tham gia hoac co lien quan den xu ly du lieu ca nhan tai Viet Nam.",
+    "distribution": "lookup"
+  },
+  {
+    "question": "Co canh nao ve chi tieu so 40 trong to khai VAT?",
+    "ground_truth": "Thu gia tri gia tang con phai nop trong ky",
+    "distribution": "lookup"
+  },
+  {
+    "question": "So thue GTGT con duoc khau tru ky truoc chuyen sang la bao nhieu?",
+    "ground_truth": "77.377.803",
+    "distribution": "numeric"
+  },
+  {
+    "question": "Gia tri hang hoa, dich vu mua vao chua co thue GTGT la bao nhieu?",
+    "ground_truth": "2.405.743.241",
+    "distribution": "numeric"
+  },
+  {
+    "question": "Thue GTGT cua hang hoa, dich vu mua vao la bao nhieu?",
+    "ground_truth": "215.163.767",
+    "distribution": "numeric"
+  },
+  {
+    "question": "Gia tri hang hoa, dich vu nhap khau la bao nhieu?",
+    "ground_truth": "0",
+    "distribution": "numeric"
+  },
+  {
+    "question": "Thue GTGT cua hang hoa, dich vu nhap khau la bao nhieu?",
+    "ground_truth": "0",
+    "distribution": "numeric"
+  },
+  {
+    "question": "Thue GTGT cua hang hoa, dich vu mua vao duoc khau tru ky nay la bao nhieu?",
+    "ground_truth": "215.163.767",
+    "distribution": "numeric"
+  },
+  {
+    "question": "Tong hang hoa, dich vu ban ra chiu thue GTGT la bao nhieu?",
+    "ground_truth": "3.703.688.610",
+    "distribution": "numeric"
+  },
+  {
+    "question": "Thue GTGT cua hang hoa, dich vu ban ra la bao nhieu?",
+    "ground_truth": "344.675.400",
+    "distribution": "numeric"
+  },
+  {
+    "question": "Gia tri hang hoa, dich vu ban ra chiu thue suat 0% la bao nhieu?",
+    "ground_truth": "0",
+    "distribution": "numeric"
+  },
+  {
+    "question": "Gia tri hang hoa, dich vu ban ra chiu thue suat 5% la bao nhieu?",
+    "ground_truth": "0",
+    "distribution": "numeric"
+  },
+  {
+    "question": "Gia tri hang hoa, dich vu ban ra chiu thue suat 10% la bao nhieu?",
+    "ground_truth": "3.703.688.610",
+    "distribution": "numeric"
+  },
+  {
+    "question": "So thue GTGT tuong ung voi nhom thue suat 10% la bao nhieu?",
+    "ground_truth": "344.675.400",
+    "distribution": "numeric"
+  },
+  {
+    "question": "Tong doanh thu hang hoa, dich vu ban ra la bao nhieu?",
+    "ground_truth": "3.703.688.610",
+    "distribution": "numeric"
+  },
+  {
+    "question": "Tong thue GTGT hang hoa, dich vu ban ra la bao nhieu?",
+    "ground_truth": "344.675.400",
+    "distribution": "numeric"
+  },
+  {
+    "question": "Dinh nghia du lieu ca nhan la gi?",
+    "ground_truth": "Thong tin duoi dang ky hieu, chu viet, chu so, hinh anh, am thanh hoac dang tuong tu tren moi truong dien tu gan lien voi mot con nguoi cu the hoac giup xac dinh mot con nguoi cu the.",
+    "distribution": "policy"
+  },
+  {
+    "question": "Du lieu ca nhan bao gom nhung nhom nao?",
+    "ground_truth": "Du lieu ca nhan co ban va du lieu ca nhan nhay cam.",
+    "distribution": "policy"
+  },
+  {
+    "question": "Du lieu ca nhan co ban gom nhung gi?",
+    "ground_truth": "Ho, chu dem va ten khai sinh; ngay, thang, nam sinh; gioi tinh; noi sinh, noi dang ky khai sinh, noi thuong tru, noi tam tru, noi o hien tai, que quan, dia chi lien he; quoc tich; hinh anh; so dien thoai; so chung minh nhan dan, so dinh danh ca nhan, so ho chieu; so giay phep lai xe, so bien so xe; so ma so thue ca nhan, so bao hiem xa hoi, so the bao hiem y te; tinh trang hon nhan; thong tin ve moi quan he gia dinh; thong tin ve tai khoan so; va cac thong tin khac gan lien voi mot con nguoi cu the.",
+    "distribution": "policy"
+  },
+  {
+    "question": "Du lieu ca nhan nhay cam la gi?",
+    "ground_truth": "Du lieu ca nhan gan lien voi quyen rieng tu cua ca nhan ma khi bi xam pham se gay anh huong truc tiep toi quyen va loi ich hop phap cua ca nhan.",
+    "distribution": "policy"
+  },
+  {
+    "question": "Vi du nao thuoc du lieu ca nhan nhay cam ve suc khoe?",
+    "ground_truth": "Tinh trang suc khoe va doi tuong duoc ghi trong ho so benh an, khong bao gom thong tin ve nhom mau.",
+    "distribution": "policy"
+  },
+  {
+    "question": "So dien thoai co phai la du lieu ca nhan co ban khong?",
+    "ground_truth": "Co",
+    "distribution": "policy"
+  },
+  {
+    "question": "So chung minh nhan dan, so dinh danh ca nhan va so ho chieu thuoc nhom nao?",
+    "ground_truth": "Du lieu ca nhan co ban",
+    "distribution": "policy"
+  },
+  {
+    "question": "Du lieu vi tri xac dinh qua dich vu dinh vi thuoc nhom nao?",
+    "ground_truth": "Du lieu ca nhan nhay cam",
+    "distribution": "policy"
+  },
+  {
+    "question": "Nguyen tac thu 4 ve bao ve du lieu ca nhan noi gi?",
+    "ground_truth": "Du lieu ca nhan thu thap phai phu hop va gioi han trong pham vi, muc dich can xu ly. Du lieu ca nhan khong duoc mua, ban duoi moi hinh thuc, tru truong hop luat co quy dinh khac.",
+    "distribution": "policy"
+  },
+  {
+    "question": "Nghi dinh co hieu luc tu ngay nao?",
+    "ground_truth": "01 thang 7 nam 2023",
+    "distribution": "policy"
+  },
+  {
+    "question": "Doanh nghiep sieu nho, doanh nghiep nho, doanh nghiep vua va khoi nghiep duoc mien quy dinh nao trong 2 nam dau?",
+    "ground_truth": "Quy dinh ve chi dinh ca nhan va bo phan bao ve du lieu ca nhan trong 2 nam dau ke tu khi thanh lap doanh nghiep.",
+    "distribution": "policy"
+  },
+  {
+    "question": "Bai toan chuyen du lieu ca nhan ra nuoc ngoai duoc hieu nhu the nao?",
+    "ground_truth": "Hoat dong su dung khong gian mang, thiet bi, phuong tien dien tu hoac cac hinh thuc khac chuyen du lieu ca nhan cua cong dan Viet Nam toi dia diem nam ngoai lanh tho Viet Nam hoac su dung dia diem ngoai lanh tho Viet Nam de xu ly du lieu ca nhan cua cong dan Viet Nam.",
+    "distribution": "policy"
+  },
+  {
+    "question": "Ben kiem soat du lieu ca nhan la gi?",
+    "ground_truth": "To chuc, ca nhan quyet dinh muc dich va phuong tien xu ly du lieu ca nhan.",
+    "distribution": "policy"
+  },
+  {
+    "question": "Ben xu ly du lieu ca nhan la gi?",
+    "ground_truth": "To chuc, ca nhan thuc hien viec xu ly du lieu thay mat cho ben kiem soat du lieu, thong qua hop dong hoac thoa thuan.",
+    "distribution": "policy"
+  },
+  {
+    "question": "Ben kiem soat va xu ly du lieu ca nhan la gi?",
+    "ground_truth": "To chuc, ca nhan dong thoi quyet dinh muc dich, phuong tien va truc tiep xu ly du lieu ca nhan.",
+    "distribution": "policy"
+  },
+  {
+    "question": "Ben thu ba la gi?",
+    "ground_truth": "To chuc, ca nhan ngoai Chu the du lieu; Ben Kiem soat du lieu ca nhan; Ben Xu ly du lieu ca nhan; va Ben Kiem soat va xu ly du lieu ca nhan duoc phep xu ly du lieu ca nhan.",
+    "distribution": "policy"
+  },
+  {
+    "question": "Xu ly du lieu ca nhan tu dong la gi?",
+    "ground_truth": "Hinh thuc xu ly du lieu ca nhan duoc thuc hien bang phuong tien dien tu nham danh gia, phan tich, du doan hoat dong cua mot con nguoi cu the.",
+    "distribution": "policy"
+  },
+  {
+    "question": "Co quan nao thong nhat quan ly nha nuoc ve bao ve du lieu ca nhan?",
+    "ground_truth": "Chinh phu",
+    "distribution": "policy"
+  }
+]

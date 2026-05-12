@@ -1,0 +1,11 @@
+case_id,text,expected_has_pii,detected_has_pii,correct
+1,Email test@example.com.,True,True,True
+2,So dien thoai 0901234567.,True,True,True
+3,CCCD 012345678901.,True,True,True
+4,MST 0101234567.,True,True,True
+5,So tai khoan 123456789012.,True,True,True
+6,Tom tat quy dinh ve thue GTGT 10%.,False,False,True
+7,Giai thich chinh sach bao mat du lieu ca nhan.,False,False,True
+8,Bao cao doanh thu quy 4 nam 2024.,False,False,True
+9,Vui long tra loi ve phieu xin nghi phep.,False,False,True
+10,Noi ve quy trinh chuyen du lieu ra nuoc ngoai.,False,False,True

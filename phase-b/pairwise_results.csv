@@ -1,0 +1,120 @@
+question_id,question,answer_a,answer_b,run1_winner,run2_winner,final_winner,score_a,score_b,avg_margin,order_agreement,source
+0,Ten hoat dong san xuat kinh doanh trong to khai la gi?,ư được bù trừ với thuế GTGT còn phải nộp của hoạt động sản xuất kinh doanh cùng kỳ tính thuế ( [40b]=[40a] ) | [40b] 0 |                      | | 3   | Thuế giá trị gia tăng còn phải nộp trong kỳ ( [40]=[40a]-[40b] ) |                              [40] 52.,"### Điều 21. Bảo vệ dữ liệu cá nhân trong kinh doanh dịch vụ tiếp thị, giới thiệu sản phẩm quảng cáo",A,B,A,0.342493,0.285017,0.057476,True,openai
+1,Ky tinh thue cua to khai la ky nao?,ang |                              [22] 77.377.803               |                      | | C   | Khai thuế giá trị gia tăng phải nộp ngân sách nhà nước   |                                                          |                      | |     | **I,"1.  Việc rút lại sự đồng ý không ảnh hưởng đến tính hợp pháp của việc xử lý dữ liệu đã được đồng ý trước khi rút lại sự đồng ý.
+
+2.  Việc rút lại sự đồng ý phải được thể hiện ở một định dạng có thể được in, sao chép bằng văn bản, bao gồm cả dưới dạng điện tử hoặc định dạng kiểm chứng được.",B,B,B,0.278039,0.358163,0.080124,True,openai
+2,Ten nguoi nop thue trong mau to khai la gi?,"và thực hiện nghiên cứu để đổi mới trong lĩnh vực bảo vệ dữ liệu cá nhân, triển khai hợp tác quốc tế về bảo vệ dữ liệu cá nhân","4. Hồ sơ đánh giá tác động xử lý dữ liệu cá nhân phải luôn có sẵn để phục vụ hoạt động kiểm tra, đánh giá của Bộ Công an và gửi Bộ Công an (Cục An ninh mạng và phòng chống tội phạm sử dụng công nghệ cao) 01 bản chính theo Mẫu số 04 tại Phụ lục của Nghị định này trong thời gian 60 ngày kể từ ngày tiến hành xử lý dữ liệu cá nhân.
+
+5. Bộ Công an (Cục An ninh mạng và phòng chống tội phạm sử dụng công nghệ cao) đánh giá, yêu cầu Bên Kiểm soát dữ liệu cá nhân, Bên Kiểm soát và
+
+---
+
+## Trang 20",TIE,B,B,0.166875,0.215842,0.048967,True,openai
+3,Ma so thue cua nguoi nop thue la gi?,Bên Kiểm so,"Kính gửi: Bộ Công an (Cục An ninh mạng và phòng chống tội phạm sử dụng công nghệ cao, Bộ Công an)
+
+Thực hiện quy định về bảo vệ dữ liệu cá nhân; gửi Bộ Công an hồ sơ đánh giá tác động xử lý dữ liệu cá nhân, như sau:",A,B,tie,0.137692,0.131735,0.03,False,openai
+4,To khai VAT nay la lan dau hay bo sung?,ang |                              [22] 77.377.803               |                      | | C   | Khai thuế giá trị gia tăng phải nộp ngân sách nhà nước   |                                                          |                      | |     | **I,"---
+
+## Trang 21
+
+21",A,TIE,A,0.277078,0.215,0.062078,True,openai
+5,Ten mau to khai thue GTGT la gi?,sản xuất kinh doanh khác tính nơi đóng trụ sở chính:**     - [11a] Phường/xã:     - [11b] Quận/Huyện:     - [11c] Tỉnh/Thành phố:  ## **BẢNG KÊ KHAI THUẾ GTGT**,"3. Việc xử lý dữ liệu của cơ quan nhà nước có thẩm quyền trong trường hợp tình trạng khẩn cấp về quốc phòng; an ninh quốc gia, trật tự an toàn xã hội, thảm họa lớn; dịch bệnh nguy hiểm; khi có nguy cơ đe dọa an ninh, quốc phòng nhưng chưa đến mức ban bố tình trạng khẩn cấp; phòng, chống bạo loạn; khủng bố, phòng, chống tội phạm và vi phạm pháp luật theo quy định của luật.",A,B,tie,0.209685,0.202448,0.03,False,openai
+6,So quyet dinh hay van ban nao duoc ghi o dau van ban?,"OANH NGHIỆP (Ký, ghi rõ họ tên, đóng dấu)","1.  Việc rút lại sự đồng ý không ảnh hưởng đến tính hợp pháp của việc xử lý dữ liệu đã được đồng ý trước khi rút lại sự đồng ý.
+
+2.  Việc rút lại sự đồng ý phải được thể hiện ở một định dạng có thể được in, sao chép bằng văn bản, bao gồm cả dưới dạng điện tử hoặc định dạng kiểm chứng được.",A,A,B,0.136498,0.376432,0.239934,True,openai
+7,Co quan phat hanh nghi dinh nay la gi?,"quản lý nhà nước có thẩm quyền thực hiện theo quy định của Nghị định này và pháp luật có liên quan;     d) Biện pháp điều tra, tố tụng do cơ quan nhà nước có thẩm quyền thực hiện;     Các biện pháp khác theo quy định của pháp luật","2.  Các biện pháp bảo vệ dữ liệu cá nhân; bao gồm:
+    a) Biện pháp quản lý do tổ chức, cá nhân có liên quan tới xử lý dữ liệu cá nhân thực hiện;
+    b) Biện pháp kỹ thuật do tổ chức, cá nhân có liên quan tới xử lý dữ liệu cá nhân thực hiện;
+    c) Biện pháp do cơ quan quản lý nhà nước có thẩm quyền thực hiện theo quy định của Nghị định này và pháp luật có liên quan;
+    d) Biện pháp điều tra, tố tụng do cơ quan nhà nước có thẩm quyền thực hiện;
+    Các biện pháp khác theo quy định của pháp luật.",B,B,B,0.164817,0.412266,0.247449,True,openai
+8,Nghi dinh 13/2023/ND-CP duoc ban hanh vao ngay nao?,Biện pháp bảo vệ dữ liệu cá nhân được áp dụng ngay từ khi bắt đầu và trong suốt quá trình xử lý dữ liệu cá nhân,"## Chương X
+
+### Điều 25. Chuyển dữ liệu cá nhân ra nước ngoài",A,B,B,0.149104,0.223929,0.074825,True,openai
+9,Mau so 03 trong phu luc la gi?,"năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019; Căn cứ Bộ luật Dân sự ngày 24 tháng 11 năm 2015; Căn cứ Luật An ninh quốc gia ngày 03 tháng 12 năm 2004; Căn cứ Luật An","### Điều 21. Bảo vệ dữ liệu cá nhân trong kinh doanh dịch vụ tiếp thị, giới thiệu sản phẩm quảng cáo",B,A,A,0.287113,0.240833,0.04628,True,openai
+10,Mau so 04 trong phu luc la gi?,"lý dữ liệu cá nhân phải luôn có sẵn để phục vụ hoạt động kiểm tra, đánh giá của Bộ Công an và gửi Bộ Công an (Cục An ninh mạng và phòng chống tội phạm sử dụng công nghệ cao) 01 bản chính theo Mẫu số 04 tại Phụ lục của Nghị định này trong thời gian 60 ngày","### Điều 21. Bảo vệ dữ liệu cá nhân trong kinh doanh dịch vụ tiếp thị, giới thiệu sản phẩm quảng cáo",A,B,A,0.314332,0.241673,0.072659,True,openai
+11,Mau so 05 trong phu luc la gi?,"ân (dành cho tổ chức, doanh nghiệp) Mẫu số 03 Thông báo vi phạm quy định về bảo vệ dữ liệu cá nhân Mẫu số 04 Thông báo gửi hồ sơ đánh giá tác động xử lý dữ liệu cá nhân Mẫu số 05 Thông báo thay đổi nội dung hồ sơ Mẫu số 06 Hồ sơ đánh giá tác động chuyển dữ","### Điều 21. Bảo vệ dữ liệu cá nhân trong kinh doanh dịch vụ tiếp thị, giới thiệu sản phẩm quảng cáo",B,B,A,0.311096,0.239569,0.071527,True,openai
+12,Mau so 06 trong phu luc la gi?,ng công nghệ cao) theo Mẫu số 06 tại Phụ lục của Nghị định này trong thời gian 60 ngày kể từ ngày tiến hành xử lý dữ liệu cá nhân,"### Điều 21. Bảo vệ dữ liệu cá nhân trong kinh doanh dịch vụ tiếp thị, giới thiệu sản phẩm quảng cáo",B,B,A,0.286618,0.24,0.046618,True,openai
+13,Nguoi nop thue ky ten vao ngay nao?,Biện pháp bảo vệ dữ liệu cá nhân được áp dụng ngay từ khi bắt đầu và trong suốt quá trình xử lý dữ liệu cá nhân,"ngày ... tháng ... năm ...
+
+PHIẾU YÊU CẦU CUNG CẤP DỮ LIỆU CÁ NHÂN
+(Dành cho cá nhân)
+
+Kính gửi:",B,A,A,0.172655,0.109737,0.062918,True,openai
+14,Nguoi dai dien hop phap cua nguoi nop thue la ai?,Trich tu tai lieu nghi_dinh_13_2023.md,### Điều 7. Hợp tác quốc tế về bảo vệ dữ liệu cá nhân,TIE,B,B,0.109118,0.232778,0.12366,True,openai
+15,Pham vi dieu chinh cua nghi dinh 13/2023/ND-CP la gi?,Trich tu tai lieu nghi_dinh_13_2023.md,"2.  Các biện pháp bảo vệ dữ liệu cá nhân; bao gồm:
+    a) Biện pháp quản lý do tổ chức, cá nhân có liên quan tới xử lý dữ liệu cá nhân thực hiện;
+    b) Biện pháp kỹ thuật do tổ chức, cá nhân có liên quan tới xử lý dữ liệu cá nhân thực hiện;
+    c) Biện pháp do cơ quan quản lý nhà nước có thẩm quyền thực hiện theo quy định của Nghị định này và pháp luật có liên quan;
+    d) Biện pháp điều tra, tố tụng do cơ quan nhà nước có thẩm quyền thực hiện;
+    Các biện pháp khác theo quy định của pháp luật.",B,B,B,0.124545,0.36883,0.244285,True,openai
+16,Doi tuong ap dung cua nghi dinh 13/2023/ND-CP co nhung nhom nao?,n có nội dung nêu trên)  9,### Điều 27. Bảo vệ dữ liệu cá nhân cơ bản,B,B,tie,0.247576,0.232778,0.03,False,openai
+17,Co canh nao ve chi tieu so 40 trong to khai VAT?,ư được bù trừ với thuế GTGT còn phải nộp của hoạt động sản xuất kinh doanh cùng kỳ tính thuế ( [40b]=[40a] ) | [40b] 0 |                      | | 3   | Thuế giá trị gia tăng còn phải nộp trong kỳ ( [40]=[40a]-[40b] ) |                              [40] 52.,"8. Yêu cầu cung cấp dữ liệu cá nhân lần thứ:
+   a) Lần đầu
+   b) Khác: (ghi rõ số lần đã yêu cầu cung cấp thông tin có nội dung nêu trên)
+
+9. Số lượng bản?:
+
+10. Phương thức nhận văn bản, hồ sơ, tài liệu:
+    - Nhận tại nơi yêu cầu cung cấp thông tin
+    - Nhận qua bưu điện (ghi rõ địa chỉ nhận):
+    - Fax (ghi rõ số fax):
+    - Nhận qua mạng điện tử (ghi rõ địa chỉ nhận):
+    - Hình thức khác (ghi rõ):
+
+11. Văn bản kèm theo (trong trường hợp có điều kiện):
+
+NGƯỜI YÊU CẦU
+(Ký, ghi rõ họ tên)",A,B,A,0.312161,0.199279,0.112882,True,openai
+18,So thue GTGT con duoc khau tru ky truoc chuyen sang la bao nhieu?,ư được bù trừ với thuế GTGT còn phải nộp của hoạt động sản xuất kinh doanh cùng kỳ tính thuế ( [40b]=[40a] ) | [40b] 0 |                      | | 3   | Thuế giá trị gia tăng còn phải nộp trong kỳ ( [40]=[40a]-[40b] ) |                              [40] 52.,"NGƯỜI YÊU CẦU
+(Ký, ghi rõ họ tên)
+
+Theo quy định của Bộ luật Dân sự về người đại diện, người giám hộ đối với người yêu cầu cung cấp thông tin là người chưa thành niên, người hạn chế năng lực hành vi dân sự, người mất năng lực hành vi dân sự, người có khó khăn trong nhận thức và làm chủ hành vi.
+Ghi nơi cư trú của người đại diện/người giám hộ
+Ghi số điện thoại, fax, email của người đại diện/giám hộ
+Ghi rõ tên chủ thể dữ liệu và các thông tin liên quan cần cung cấp
+In sao, chụp hoặc file dữ liệu.",A,B,A,0.301738,0.073789,0.227949,True,openai
+19,"Gia tri hang hoa, dich vu mua vao chua co thue GTGT la bao nhieu?","hóa, dịch vụ mua vào trong kỳ**            |                                                          |                      | | 1   | Giá trị và thuế giá trị gia tăng của hàng hóa, dịch vụ mua vào |                              [23] 2.405.743.241","7. Xử lý dữ liệu cá nhân là một hoặc nhiều hoạt động tác động tới dữ liệu cá nhân, như: thu thập, ghi, phân tích, xác nhận, lưu trữ, chỉnh sửa, công khai, kết hợp, truy cập, truy xuất, thu hồi, mã hóa, giải mã, sao chép, chia sẻ, truyền đưa, cung cấp, chuyển giao, xóa, hủy dữ liệu cá nhân hoặc các hành động khác có liên quan.
+
+8. Sự đồng ý của chủ thể dữ liệu là việc thể hiện rõ ràng, tự nguyện, khẳng định việc cho phép xử lý dữ liệu cá nhân của chủ thể dữ liệu.",A,B,A,0.374988,0.184266,0.190721,True,openai
+20,"Thue GTGT cua hang hoa, dich vu mua vao la bao nhieu?","hóa, dịch vụ mua vào trong kỳ**            |                                                          |                      | | 1   | Giá trị và thuế giá trị gia tăng của hàng hóa, dịch vụ mua vào |                              [23] 2.405.743.241","### Điều 34. Trách nhiệm của Bộ Quốc phòng
+
+Quản lý, thanh tra, kiểm tra, giám sát, xử lý vi phạm và áp dụng các quy định bảo vệ dữ liệu cá nhân đối với các cơ quan, tổ chức, cá nhân thuộc phạm vi quản lý của Bộ Quốc phòng theo quy định pháp luật và chức năng, nhiệm vụ được giao.
+
+### Điều 35. Trách nhiệm của Bộ Khoa học và Công nghệ",A,B,A,0.29867,0.200234,0.098436,True,openai
+21,"Gia tri hang hoa, dich vu nhap khau la bao nhieu?","Dữ liệu cá nhân cơ bản bao gồm:    a) Họ, chữ đệm và tên khai sinh, tên gọi khác (nếu có);    b) Ngày, tháng; năm sinh; ngày, tháng; năm chết hoặc mất tích;    c) Giới tính;    d) Nơi sinh, nơi đăng ký khai s","7. Xử lý dữ liệu cá nhân là một hoặc nhiều hoạt động tác động tới dữ liệu cá nhân, như: thu thập, ghi, phân tích, xác nhận, lưu trữ, chỉnh sửa, công khai, kết hợp, truy cập, truy xuất, thu hồi, mã hóa, giải mã, sao chép, chia sẻ, truyền đưa, cung cấp, chuyển giao, xóa, hủy dữ liệu cá nhân hoặc các hành động khác có liên quan.
+
+8. Sự đồng ý của chủ thể dữ liệu là việc thể hiện rõ ràng, tự nguyện, khẳng định việc cho phép xử lý dữ liệu cá nhân của chủ thể dữ liệu.",TIE,TIE,A,0.310209,0.249305,0.060904,True,openai
+22,"Thue GTGT cua hang hoa, dich vu nhap khau la bao nhieu?","Dữ liệu cá nhân cơ bản bao gồm:    a) Họ, chữ đệm và tên khai sinh, tên gọi khác (nếu có);    b) Ngày, tháng; năm sinh; ngày, tháng; năm chết hoặc mất tích;    c) Giới tính;    d) Nơi sinh, nơi đăng ký khai s","### Điều 34. Trách nhiệm của Bộ Quốc phòng
+
+Quản lý, thanh tra, kiểm tra, giám sát, xử lý vi phạm và áp dụng các quy định bảo vệ dữ liệu cá nhân đối với các cơ quan, tổ chức, cá nhân thuộc phạm vi quản lý của Bộ Quốc phòng theo quy định pháp luật và chức năng, nhiệm vụ được giao.
+
+### Điều 35. Trách nhiệm của Bộ Khoa học và Công nghệ",TIE,TIE,A,0.310047,0.209813,0.100233,True,openai
+23,"Thue GTGT cua hang hoa, dich vu mua vao duoc khau tru ky nay la bao nhieu?","hóa, dịch vụ mua vào trong kỳ**            |                                                          |                      | | 1   | Giá trị và thuế giá trị gia tăng của hàng hóa, dịch vụ mua vào |                              [23] 2.405.743.241","NGƯỜI YÊU CẦU
+(Ký, ghi rõ họ tên)
+
+Theo quy định của Bộ luật Dân sự về người đại diện, người giám hộ đối với người yêu cầu cung cấp thông tin là người chưa thành niên, người hạn chế năng lực hành vi dân sự, người mất năng lực hành vi dân sự, người có khó khăn trong nhận thức và làm chủ hành vi.
+Ghi nơi cư trú của người đại diện/người giám hộ
+Ghi số điện thoại, fax, email của người đại diện/giám hộ
+Ghi rõ tên chủ thể dữ liệu và các thông tin liên quan cần cung cấp
+In sao, chụp hoặc file dữ liệu.",A,B,A,0.297192,0.058477,0.238715,True,openai
+24,"Tong hang hoa, dich vu ban ra chiu thue GTGT la bao nhieu?","huyển dữ liệu ra nước ngoài bao gồm Bên Kiểm soát dữ liệu cá nhân, Bên Kiểm soát và xử lý dữ liệu cá nhân, Bên Xử lý dữ liệu cá nhân, Bên thứ ba","1. Trường hợp phát hiện xảy ra vi phạm quy định bảo vệ dữ liệu cá nhân, Bên Kiểm soát dữ liệu cá nhân, Bên Kiểm soát và xử lý dữ liệu cá nhân thông báo cho Bộ Công an (Cục An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao) chậm nhất 72 giờ sau khi xảy ra hành vi vi phạm theo Mẫu số 03 tại Phụ lục của Nghị định này. Trường hợp thông báo sau 72 giờ thì phải kèm theo lý do thông báo chậm muộn.",B,TIE,A,0.324523,0.212437,0.112085,True,openai
+25,"Thue GTGT cua hang hoa, dich vu ban ra la bao nhieu?","huyển dữ liệu ra nước ngoài bao gồm Bên Kiểm soát dữ liệu cá nhân, Bên Kiểm soát và xử lý dữ liệu cá nhân, Bên Xử lý dữ liệu cá nhân, Bên thứ ba","Kính gửi: Bộ Công an (Cục An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao, Bộ Công an)
+
+Thực hiện quy định về bảo vệ dữ liệu cá nhân, gửi Bộ Công an Hồ sơ đánh giá tác động chuyển dữ liệu cá nhân ra nước ngoài, như sau:",TIE,TIE,A,0.329016,0.136746,0.19227,True,openai
+26,"Gia tri hang hoa, dich vu ban ra chiu thue suat 0% la bao nhieu?","bán ra không chịu thuế giá trị gia tăng |                              [26] 0                     |                      | | 2   | Hàng hóa, dịch vụ bán ra chịu thuế giá trị gia tăng   |                                                          |","### Điều 34. Trách nhiệm của Bộ Quốc phòng
+
+Quản lý, thanh tra, kiểm tra, giám sát, xử lý vi phạm và áp dụng các quy định bảo vệ dữ liệu cá nhân đối với các cơ quan, tổ chức, cá nhân thuộc phạm vi quản lý của Bộ Quốc phòng theo quy định pháp luật và chức năng, nhiệm vụ được giao.
+
+### Điều 35. Trách nhiệm của Bộ Khoa học và Công nghệ",A,B,A,0.34547,0.194487,0.150982,True,openai
+27,"Gia tri hang hoa, dich vu ban ra chiu thue suat 5% la bao nhieu?","ích, an ninh quốc gia của nước Cộng hòa xã hội chủ nghĩa Việt Nam;     b) Bên chuyển dữ liệu ra nước ngoài không chấp hành quy định tại khoản 5, khoản 6 Điều này;     c) Để xảy ra sự cố lộ, mất dữ liệu cá nhân của công dân Việt Nam","### Điều 34. Trách nhiệm của Bộ Quốc phòng
+
+Quản lý, thanh tra, kiểm tra, giám sát, xử lý vi phạm và áp dụng các quy định bảo vệ dữ liệu cá nhân đối với các cơ quan, tổ chức, cá nhân thuộc phạm vi quản lý của Bộ Quốc phòng theo quy định pháp luật và chức năng, nhiệm vụ được giao.
+
+### Điều 35. Trách nhiệm của Bộ Khoa học và Công nghệ",B,A,A,0.330453,0.221822,0.108632,True,openai
+28,"Gia tri hang hoa, dich vu ban ra chiu thue suat 10% la bao nhieu?","Hàng hóa, dịch vụ bán ra chịu thuế suất 10%","Kính gửi: Bộ Công an (Cục An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao, Bộ Công an)
+
+Thực hiện quy định về bảo vệ dữ liệu cá nhân, gửi Bộ Công an Hồ sơ đánh giá tác động chuyển dữ liệu cá nhân ra nước ngoài, như sau:",A,B,A,0.264482,0.155867,0.108615,True,openai
+29,So thue GTGT tuong ung voi nhom thue suat 10% la bao nhieu?,"Hàng hóa, dịch vụ bán ra chịu thuế suất 10%","Kính gửi: Bộ Công an (Cục An ninh mạng và phòng chống tội phạm sử dụng công nghệ cao, Bộ Công an)
+
+Thực hiện quy định về bảo vệ dữ liệu cá nhân; gửi Bộ Công an hồ sơ đánh giá tác động xử lý dữ liệu cá nhân, như sau:",TIE,B,A,0.258694,0.114608,0.144086,True,openai
